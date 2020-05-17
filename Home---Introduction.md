@@ -1,4 +1,5 @@
-In this program there are four types of entities: agents, walls, doors and exits.  
+### Brief Introduction
+In this program there are four types of entities: agents, walls, doors and exits.
 
 **Exits**: Exits are a special types of doors which finally evacuate agents to the safety.  Thus they may be considered as safety areas, and computation of an agent stops when the agent reaches the exits.  Exits must be specified in .csv file.  In the program exits are only defined as rectangular areas.  
 
