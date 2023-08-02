@@ -29,6 +29,7 @@ to exits. In current program doors are only specified as rectangular
 object.  
 
 <startX, startY>: Upper left point for rectangular door.
+
 <endX, endY>:Lower right point for rectangular door.
 
 |arrow|: Direction assigned to the door so that agents will be guided
@@ -61,6 +62,7 @@ are only defined as rectangular areas. The specific features of an
 exit is given as below.
 
 <startX, startY>: Upper left point for rectangular exit.
+
 <endX, endY>:Lower right point for rectangular exit.
 
 |arrow|: Direction assigned to the exit so that agents will be guided.
@@ -87,6 +89,7 @@ algorithm.
 **Agents**: Finally and most importantly, agents are the core entity in computation process. They interact with each other to form collective behavior of crowd. They also interact with above types of entities to form egress motion toward exits. The resulting program is essentially a multi-agent simulation of pedestrian crowd. Each agent is modeled by extending the well-known social force model. The model is further advanced by integrating several features including pre-evacuation behavior, group behavior, way-finding behavior and so forth.')  
 
 <InitalX, InitialY>: Initial position of an agent in 2D planar space. 
+
 <DestX, DestY>: Destination position in 2D planar space.  This value is almost not used in current computational loop because the destination position is automatically determined by the exit selection algorithm.  When the exit is selected by an agent, the destination position is given by the exit position. 
 |mass|: The mass of agents.  
 |tau|: Tau parameter in the social force model, or as usually called relaxation time in many-particle systems or statistical physics, and it critically affects how fast the actual velocity converges to the desired velocity.  
@@ -95,7 +98,5 @@ algorithm.
 |p|: parameter p in opinion dynamics, and it affects herding effect.  
 |pMode|: This parameter affects how parameter p is dynamically changing.  Currently it is not used in computational loop.  
 |aType|: The type of way-finding behaviors.  Some agents may actively search for exits while others may just follow the crowd.  In current simulation all agents follow the egress flow field, and thus this parameter is not actually used in existing version of code.  
-|ID|: ID number assigned to this agent. ID number is optionally shown in the pygame screen. \n\n|inComp|: a boolean variable to indicate if the agent is in computation loop or not. Normally it is given true. If users want to remove an agent in simulation, they could assign it be to false for test.')
-
-**Agents**: Finally and most importantly, agents are the core entity in computation.  They interact with each other to form collective behavior of crowd.  They also interact with above three types of entities to form egress motion toward exits.  The resulting program is essentially a multi-agent simulation of pedestrian crowd.  Each agent is modeled by extending traditional social force model.  The model is further advanced by integrating several features including pre-evacuation behavior, group behavior, way-finding behavior and so forth.  
+|ID|: ID number assigned to this agent. ID number is optionally shown in the pygame screen. \n\n|inComp|: a boolean variable to indicate if the agent is in computation loop or not. Normally it is given true. If users want to remove an agent in simulation, they could assign it be to false for test.
 
