@@ -2,7 +2,7 @@
 
 The software is mainly made up of four components: Simulation, Startpage(User Interface), Visulization, DataTool
 
-agent.py or agent_model_obst3.py 
+agent.py
 This is the agent class which defines the model of evacuee pedestrians.  
 
 obst.py 
